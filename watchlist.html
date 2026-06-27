@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">My Collection</p>
+          <h1>My Watchlist</h1>
+          <p class="hero-copy">
+            Add movies to your personal watchlist and track your favorites.
+          </p>
+        </div>
+        <div class="hero-badge" id="watchlistBadge">0 Titles</div>
+      </header>
+
+      <div class="search-container">
+        <div class="search-input-wrapper">
+          <i class="bi bi-search"></i>
+          <input 
+            type="text" 
+            id="movieSearchInput" 
+            class="movie-search-input" 
+            placeholder="Search and add movies..."
+            autocomplete="off"
+          />
+        </div>
+        <div id="searchDropdown" class="search-dropdown"></div>
+      </div>
+
+      <main class="movie-grid" id="movieGrid"></main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
